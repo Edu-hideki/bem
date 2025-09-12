@@ -1,0 +1,48 @@
+@use 'variaveis' as v;
+@use 'mixins';
+
+.menu{
+    @include mixins.border-radius;
+    @include mixins.display-default;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: calc(v.$margin-default*1.25);
+    padding: calc(v.$padding-default*2);
+    background-color: v.$background-color-white;
+    gap:v.$gap;
+
+    &__logomarca{
+        width: 15%;
+    }
+}
+
+.nav{
+    @include mixins.padding-default;
+    @include mixins.margin-default;
+    @include mixins.border-radius;
+    background-color: v.$background-color-orange;
+
+    &__list{
+        @include mixins.display-default;
+        color: v.$color-text-white;
+        gap: calc(v.$gap*2);
+        font-weight: bold;
+        list-style: none;
+    }
+
+    &__item a{
+        @include mixins.display-default;
+        transition: 0.3s;
+        text-decoration: none;
+
+        &:hover{
+            color: black;
+            transition: 0.3s;
+        }
+    }
+}
+
+.mobile__message{
+    display: none;
+}

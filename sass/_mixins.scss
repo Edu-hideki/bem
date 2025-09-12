@@ -1,0 +1,17 @@
+@use 'variaveis' as v;
+
+@mixin padding-default{
+    padding: v.$padding-default;
+}
+
+@mixin margin-default{
+    margin: v.$margin-default;
+}
+
+@mixin display-default{
+    display: v.$display-default;
+}
+
+@mixin border-radius{
+    border-radius: v.$border-radius;
+}

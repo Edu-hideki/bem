@@ -1,0 +1,73 @@
+@use 'variaveis' as v;
+@use 'mixins';
+
+@use 'base';
+@use 'layout';
+@use 'components';
+
+
+@media (max-width: 600px){
+
+    body{
+        margin: calc(v.$margin-default*0);
+        padding: calc(v.$padding-default*0);
+    }
+    .menu{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .mobile__message{
+        display: v.$display-default;
+        color: rgb(252, 74, 61);
+        font-style: italic;
+    }
+
+    .conteudo{
+        margin-top: calc(v.$margin-default*0);
+        padding-top: calc(v.$padding-default*0);
+
+        &__servicos{
+            grid-template-columns: 1fr;
+        }
+
+        &__input{
+            max-width: 25%;
+        }
+
+        &__caixa{
+            max-width: 80%;
+        }
+
+        &__contato{
+            flex-direction: column;
+        }
+
+        &__botao{
+            width: 20%;
+        }
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px){
+
+    body{
+        margin: calc(v.$margin-default*0);
+        padding: calc(v.$padding-default*0);
+    }
+
+    .menu{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .conteudo__contato{
+        flex-direction: column;
+    }
+
+    .mobile__message{
+        display: flex;
+        color: rgb(252, 74, 61);
+        font-style: italic;
+    }
+}

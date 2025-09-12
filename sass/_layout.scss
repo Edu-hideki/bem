@@ -1,0 +1,192 @@
+@use 'variaveis' as v;
+@use 'mixins';
+
+
+.conteudo{
+    @include mixins.display-default;
+    margin: calc(v.$margin-default*1.25);
+    padding: calc(v.$padding-default*2);
+    background-color: v.$background-color-white;
+    gap: v.$gap;
+    flex-direction: column;
+    width: 90%;
+
+    &__home{
+        @include mixins.border-radius;
+        margin: calc(v.$margin-default*2);
+        padding: calc(v.$padding-default*2);
+        background-color: v.$background-color-orange;
+        color: v.$color-text-white;
+        text-align: left;
+        font-weight: bold;
+    }
+
+    &__titulo{
+        @include mixins.padding-default;
+        @include mixins.margin-default;
+        @include mixins.border-radius;
+        color: v.$color-text-grey;
+        text-align: center;
+        align-items: center;
+        border: solid;
+        border-width: 0.1rem;
+    }
+
+    &__paragrafo{
+        color: v.$color-text-white;
+        padding-top: v.$padding-default;
+    }
+
+    &__diferenciais{
+        @include mixins.display-default;
+        margin: calc(v.$margin-default*0);
+        padding: calc(v.$padding-default*2);
+        gap: calc(v.$gap*2);
+        color:v.$color-text-white;
+        display: grid;
+        grid-template-columns: repeat(autofit,minmax(15rem,1fr) );
+        text-align: justify;
+    }
+
+    &__item{
+        @include mixins.padding-default;
+        @include mixins.border-radius;
+        background-color: v.$background-color-orange;
+        align-items: center;
+        text-align: center;
+        color: v.$color-text-grey;
+
+        &--color{
+            color: v.$color-text-grey;
+        }
+    }
+
+    &__sobre{
+        @include mixins.border-radius;
+        margin: 0 2rem 2rem 2rem;
+        padding: calc(v.$padding-default*2);
+        background-color: v.$background-color-orange;
+        color: v.$color-text-white;
+    }
+
+    &__servicos{
+        margin: calc(v.$margin-default*2);
+        margin-top: calc(v.$margin-default*0);
+        color: v.$color-text-grey;
+        gap: calc(v.$gap*2);
+        display: grid;
+        grid-template-columns: repeat(3,8fr);
+        text-align: center;
+    }
+
+    &__elemento{
+        @include mixins.display-default;
+        @include mixins.padding-default;
+        @include mixins.border-radius;
+        background-color: v.$background-color-orange;
+        align-items: center;
+        text-align: center;
+    }
+
+    &__depoimentos{
+        @include mixins.border-radius;
+        margin: calc(v.$margin-default*2);
+        margin-top: calc(v.$margin-default*0);
+        padding: calc(v.$padding-default*2);
+        background-color: v.$background-color-orange;
+        color: v.$color-text-white;
+        text-align: justify;
+    }
+
+    &__avaliacao{
+        color: v.$color-text-grey;
+        padding-top: v.$padding-default;
+    }
+
+    &__contato{
+        margin: calc(v.$margin-default*2);
+        margin-top: calc(v.$margin-default*0);
+    }
+
+    &__infos{
+        @include mixins.display-default;
+        gap: v.$gap;
+        margin-top: v.$margin-default;
+        flex-wrap: wrap;
+        list-style: none;
+    }
+
+    &__objeto{
+        @include mixins.display-default;
+        @include mixins.padding-default;
+        @include mixins.border-radius;
+        background-color: v.$background-color-orange;
+        color: v.$color-text-grey;
+        flex: 1; 
+        font-weight: bold;
+        text-align: center;
+    }
+
+    &__formulario{
+        @include mixins.border-radius;
+        padding: calc(v.$padding-default*2);
+        margin: calc(v.$margin-default*2);
+        background-color: v.$background-color-orange;
+        color: v.$color-text-white;
+    }
+
+    &__input{
+        padding: calc(v.$padding-default*0.5);
+        margin-top: v.$margin-default;
+        margin-bottom: v.$margin-default;
+        gap: v.$gap;
+        border-radius: calc(v.$border-radius*2);
+        display:inline-block;
+        justify-content: space-between;
+        grid-template-columns: repeat(2,2fr);
+        border-width: 0.1rem;
+        width: 100%;
+        max-width: 31%;
+    }
+
+    &__caixa{
+        padding: calc(v.$padding-default*0.5);
+        margin-top: v.$margin-default;
+        margin-bottom: v.$margin-default;
+        border-radius: calc(v.$border-radius*2);
+        font-family: v.$font-family;
+        width: 98%;
+    }
+
+    &__botao{
+        @include mixins.border-radius;
+        padding: calc(v.$padding-default*0.25);
+        color: v.$color-text-white;
+        display: block;
+        justify-content: center;
+        width: 10%;
+        border-width: 0.1rem;
+        background-color: rgb(66, 66, 66);
+        align-items: center;
+        cursor: pointer;
+
+        &:hover{
+            background-color: v.$background-color-white;
+            color: black;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+    }
+
+    &__rodape{
+        @include mixins.border-radius;
+        @include mixins.padding-default;
+        margin-right: calc(v.$margin-default*2);
+        margin-left: calc(v.$margin-default*2);
+        text-align: center;
+        border-color: rgb(36, 36, 36);
+        border-style: solid;
+        border-width: 0.1rem;
+    }
+
+}

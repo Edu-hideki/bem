@@ -1,0 +1,17 @@
+@use 'variaveis' as v;
+@use 'mixins';
+
+//Reset
+*{
+margin: 0;
+padding: 0;
+}
+
+body{
+    @include mixins.padding-default;
+    @include mixins.margin-default;
+    font-family:  v.$font-family;
+    background-color: white;
+    font-size: 1rem;
+    line-height: 1.5;
+}
